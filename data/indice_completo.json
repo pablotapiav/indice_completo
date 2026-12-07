@@ -4,7 +4,7 @@
   "_nota_regional": "docs/LIMITACION_REGIONAL.md",
   "base_periodo": "2026-09-23",
   "costo_racion_base_clp": 1008.09,
-  "generado_en": "2026-11-30T22:07:03.175378+00:00",
+  "generado_en": "2026-12-07T22:36:42.185647+00:00",
   "serie_nacional": [
     {
       "fecha": "2026-09-23",
@@ -365,6 +365,42 @@
           "aporte_clp": 113.1
         }
       ]
+    },
+    {
+      "fecha": "2026-12-07",
+      "precio_completo_clp": 1014.45,
+      "indice": 99.88,
+      "n_cadenas": 3,
+      "desglose": [
+        {
+          "categoria": "salchicha",
+          "precio_unitario": 878.61,
+          "unidad": "100g",
+          "gramos_racion": 70,
+          "aporte_clp": 615.03
+        },
+        {
+          "categoria": "mayonesa",
+          "precio_unitario": 377.71,
+          "unidad": "100g",
+          "gramos_racion": 15,
+          "aporte_clp": 56.66
+        },
+        {
+          "categoria": "palta",
+          "precio_unitario": 4593.33,
+          "unidad": "kg",
+          "gramos_racion": 50,
+          "aporte_clp": 229.67
+        },
+        {
+          "categoria": "tomate",
+          "precio_unitario": 3770.0,
+          "unidad": "kg",
+          "gramos_racion": 30,
+          "aporte_clp": 113.1
+        }
+      ]
     }
   ],
   "cadenas": [
@@ -376,7 +412,7 @@
       "razon_corta": null,
       "razon_pendiente": null,
       "precio_completo_clp": 523.69,
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-07",
       "desglose": [
         {
           "categoria": "salchicha",
@@ -475,6 +511,40 @@
               "aporte_clp": 59.7
             }
           ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio_completo_clp": 523.69,
+          "desglose": [
+            {
+              "categoria": "salchicha",
+              "precio_unitario": 399.0,
+              "unidad": "100g",
+              "gramos_racion": 70,
+              "aporte_clp": 279.3
+            },
+            {
+              "categoria": "mayonesa",
+              "precio_unitario": 231.25,
+              "unidad": "100g",
+              "gramos_racion": 15,
+              "aporte_clp": 34.69
+            },
+            {
+              "categoria": "palta",
+              "precio_unitario": 3000.0,
+              "unidad": "kg",
+              "gramos_racion": 50,
+              "aporte_clp": 150.0
+            },
+            {
+              "categoria": "tomate",
+              "precio_unitario": 1990.0,
+              "unidad": "kg",
+              "gramos_racion": 30,
+              "aporte_clp": 59.7
+            }
+          ]
         }
       ]
     },
@@ -485,8 +555,8 @@
       "metodo": "automatico",
       "razon_corta": null,
       "razon_pendiente": null,
-      "precio_completo_clp": 1235.31,
-      "fecha": "2026-11-30",
+      "precio_completo_clp": 1233.73,
+      "fecha": "2026-12-07",
       "desglose": [
         {
           "categoria": "salchicha",
@@ -497,10 +567,10 @@
         },
         {
           "categoria": "mayonesa",
-          "precio_unitario": 493.42,
+          "precio_unitario": 482.89,
           "unidad": "100g",
           "gramos_racion": 15,
-          "aporte_clp": 74.01
+          "aporte_clp": 72.43
         },
         {
           "categoria": "palta",
@@ -823,6 +893,40 @@
               "aporte_clp": 78.9
             }
           ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio_completo_clp": 1233.73,
+          "desglose": [
+            {
+              "categoria": "salchicha",
+              "precio_unitario": 1118.42,
+              "unidad": "100g",
+              "gramos_racion": 70,
+              "aporte_clp": 782.89
+            },
+            {
+              "categoria": "mayonesa",
+              "precio_unitario": 482.89,
+              "unidad": "100g",
+              "gramos_racion": 15,
+              "aporte_clp": 72.43
+            },
+            {
+              "categoria": "palta",
+              "precio_unitario": 5990.0,
+              "unidad": "kg",
+              "gramos_racion": 50,
+              "aporte_clp": 299.5
+            },
+            {
+              "categoria": "tomate",
+              "precio_unitario": 2630.0,
+              "unidad": "kg",
+              "gramos_racion": 30,
+              "aporte_clp": 78.9
+            }
+          ]
         }
       ]
     },
@@ -833,8 +937,8 @@
       "metodo": "automatico",
       "razon_corta": null,
       "razon_pendiente": null,
-      "precio_completo_clp": 1245.94,
-      "fecha": "2026-11-30",
+      "precio_completo_clp": 1285.94,
+      "fecha": "2026-12-07",
       "desglose": [
         {
           "categoria": "salchicha",
@@ -852,10 +956,10 @@
         },
         {
           "categoria": "palta",
-          "precio_unitario": 3990.0,
+          "precio_unitario": 4790.0,
           "unidad": "kg",
           "gramos_racion": 50,
-          "aporte_clp": 199.5
+          "aporte_clp": 239.5
         },
         {
           "categoria": "tomate",
@@ -1196,6 +1300,40 @@
               "unidad": "kg",
               "gramos_racion": 50,
               "aporte_clp": 199.5
+            },
+            {
+              "categoria": "tomate",
+              "precio_unitario": 6690.0,
+              "unidad": "kg",
+              "gramos_racion": 30,
+              "aporte_clp": 200.7
+            }
+          ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio_completo_clp": 1285.94,
+          "desglose": [
+            {
+              "categoria": "salchicha",
+              "precio_unitario": 1118.42,
+              "unidad": "100g",
+              "gramos_racion": 70,
+              "aporte_clp": 782.89
+            },
+            {
+              "categoria": "mayonesa",
+              "precio_unitario": 419.0,
+              "unidad": "100g",
+              "gramos_racion": 15,
+              "aporte_clp": 62.85
+            },
+            {
+              "categoria": "palta",
+              "precio_unitario": 4790.0,
+              "unidad": "kg",
+              "gramos_racion": 50,
+              "aporte_clp": 239.5
             },
             {
               "categoria": "tomate",
